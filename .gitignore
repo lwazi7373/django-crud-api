@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Django
+*.sqlite3         
+*.log
+db.sqlite3-journal
+media/              
+/staticfiles/      
+.DS_Store           
+*.pot
+*.pyc
+*.mo
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Environment variables
+.env
